@@ -1,0 +1,36 @@
+- IT技术社区
+    - [博客园](https://www.cnblogs.com/)
+    - [CSDN](https://www.csdn.net/)
+    - [CSDN博客](https://blog.csdn.net/column.html)
+    - [51CTO](http://www.51cto.com/)
+    - [V2EX](https://www.v2ex.com/)
+    - [人人都是产品经理](http://www.woshipm.com/)
+    - [Stack Overflow](https://stackoverflow.com/)(与程序相关的IT技术问答网站)
+- IT技能学习
+    - [慕课网](https://www.imooc.com/)
+    - [CSDN学院](https://edu.csdn.net/)
+    - [CSDN知识库](http://lib.csdn.net/)
+    - [极客学院](https://www.jikexueyuan.com/)
+    - [php中文网](http://www.php.cn/)
+    - [菜鸟教程](http://www.runoob.com/)(提供了最全的编程技术基础教程)
+    - [巴比特图书](http://book.8btc.com/)(区块链领域的专业出版平台)
+    - [网易云课堂](http://study.163.com/)
+- 源码平台
+    - [开源中国](https://www.oschina.net/)
+    - [互站网](https://www.huzhan.com/)    
+- API或开放平台
+    - [百度地图开放平台](http://lbsyun.baidu.com/)
+    - [SUBMAIL赛邮云通信](https://www.mysubmail.com/)（邮件和短信的云服务）
+    - [华为区块链服务 BCS](https://www.huaweicloud.com/product/bcs.html)(区块链技术平台服务)
+    - [getoutline]()(谷歌翻墙套件)
+    - [mockaroo.](https://www.mockaroo.com/)(随机数据生成工具)
+    - [在线生成数据库连接字符串](https://www.connectionstrings.com/)
+- .NET控件
+    - [ComponentOne Studio Enterprise](http://www.gcpowertools.com.cn/products/componentone_studio_enterprise.htm)（一款专注于企业应用的.NET全功能控件套包）
+- 网站查询
+    - [webscan.cc](http://www.webscan.cc) (同IP网站查询,C段查询,IP反查域名,C段旁注,旁注工具)
+    - [360网站安全检测](http://webscan.360.cn/) (在线安全检测，网站漏洞修复，网站后门检测)
+    - [ZoomEye](https://www.zoomeye.org)(一款针对网络空间的搜索引擎，收录了互联网空间中的设备、网站及其使用的服务或组件等信息)
+- 代码编辑器
+    - [Sublime Text](https://www.sublimetext.com/)
+    - [VS Code](https://code.visualstudio.com/)
